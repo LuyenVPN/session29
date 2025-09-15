@@ -1,0 +1,112 @@
+{
+  "product": [
+    {
+      "id": 1,
+      "product_name": "Dien thoai A1",
+      "image": "https://picsum.photos/seed/a1/400/300",
+      "price": 3500000,
+      "quantity": 10,
+      "created_at": "2025-09-01T09:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "product_name": "Laptop B2",
+      "image": "https://picsum.photos/seed/b2/400/300",
+      "price": 15500000,
+      "quantity": 5,
+      "created_at": "2025-09-02T10:30:00.000Z"
+    },
+    {
+      "id": 3,
+      "product_name": "Tai nghe C3",
+      "image": "https://picsum.photos/seed/c3/400/300",
+      "price": 490000,
+      "quantity": 25,
+      "created_at": "2025-09-05T08:15:00.000Z"
+    },
+    {
+      "id": 4,
+      "product_name": "Ban phim D4",
+      "image": "https://picsum.photos/seed/d4/400/300",
+      "price": 320000,
+      "quantity": 40,
+      "created_at": "2025-09-07T14:45:00.000Z"
+    },
+    {
+      "id": 5,
+      "product_name": "Chuot E5",
+      "image": "https://picsum.photos/seed/e5/400/300",
+      "price": 270000,
+      "quantity": 33,
+      "created_at": "2025-09-10T12:05:00.000Z"
+    }
+  ],
+  "student": [
+    {
+      "id": 1,
+      "student_name": "Nguyen Van A",
+      "email": "a.nguyen@example.com",
+      "address": "Ha Noi",
+      "phone": "0901000001",
+      "status": true,
+      "created_at": "2025-09-01T09:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "student_name": "Tran Thi B",
+      "email": "b.tran@example.com",
+      "address": "Ho Chi Minh",
+      "phone": "0902000002",
+      "status": false,
+      "created_at": "2025-09-02T10:30:00.000Z"
+    },
+    {
+      "id": 3,
+      "student_name": "Le Van C",
+      "email": "c.le@example.com",
+      "address": "Da Nang",
+      "phone": "0903000003",
+      "status": true,
+      "created_at": "2025-09-05T08:15:00.000Z"
+    },
+    {
+      "id": 4,
+      "student_name": "Pham Thi D",
+      "email": "d.pham@example.com",
+      "address": "Hai Phong",
+      "phone": "0904000004",
+      "status": true,
+      "created_at": "2025-09-07T14:45:00.000Z"
+    },
+    {
+      "id": 5,
+      "student_name": "Do Van E",
+      "email": "e.do@example.com",
+      "address": "Can Tho",
+      "phone": "0905000005",
+      "status": false,
+      "created_at": "2025-09-10T12:05:00.000Z"
+    },
+    {
+      "student_name": "Nguyen Van F",
+      "email": "f.nguyen@example.com",
+      "address": "Bac Ninh",
+      "phone": "0906000006",
+      "status": true,
+      "created_at": "2025-09-15T19:22:48.528Z",
+      "id": 6
+    }
+  ],
+  "todos": [
+    {
+      "id": 1,
+      "name": "Lam bai",
+      "completed": false
+    },
+    {
+      "name": "Build web app",
+      "completed": false,
+      "id": 3
+    }
+  ]
+}
